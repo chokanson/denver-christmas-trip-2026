@@ -68,6 +68,11 @@ section{scroll-margin-top:64px}
 .filter-btn:hover{border-color:var(--pine)}
 .filter-btn.active{background:var(--pine);border-color:var(--pine);color:#fff}
 [hidden]{display:none !important}
+#key-details{background:#eef6fb;border-color:var(--pine)}
+#key-details h2{border-bottom-color:var(--pine)}
+.kd-phase h3{margin:.1rem 0 .45rem;font-size:1.15rem;color:var(--pine-dark)}
+.kd-phase ul{margin-bottom:.1rem}
+.kd-phase li{margin:.4rem 0}
 </style>
 </head>
 <body>
@@ -78,6 +83,7 @@ section{scroll-margin-top:64px}
   <div class="countdown" id="countdown">Counting down…</div>
 </header>
 <nav class="site-nav" aria-label="Page sections">
+  <a href="#key-details">Key details</a>
   <a href="#plan">Day-by-day plan</a>
   <a href="#bookings">Bookings &amp; confirmations</a>
   <a href="#sunday">Sunday in Winter Park</a>
@@ -86,6 +92,115 @@ section{scroll-margin-top:64px}
   <a href="#todos">Open to-dos</a>
 </nav>
 <main>
+
+<section id="key-details">
+  <h2>Key details</h2>
+
+  <div class="kd-phase" data-phase="before">
+    <h3>Before you go</h3>
+    <ul>
+      <li><strong>Counting down:</strong> <span id="kd-countdown">we fly out on Tuesday evening, December 22.</span></li>
+      <li><strong>Sign the snowcat waivers now</strong> — all 8 participants need one signed in advance. Use the waiver link from the Winter Park confirmation email.</li>
+      <li><strong>Chris:</strong> tap GET PREPARED in the Enterprise email and enter your license and payment before pickup — the online check-in can't be finished at the counter line.</li>
+      <li><strong>Goggles</strong> for Chris, Gray, Ellis, and Cohen: borrow a spare pair from Carrie, or buy in Colorado after we arrive.</li>
+      <li><strong>Snowcat deadline:</strong> free cancellation ends December 20 — after that, the tour is locked in.</li>
+    </ul>
+  </div>
+
+  <div class="kd-phase" data-phase="2026-12-22" hidden>
+    <h3>Today — Tuesday, December 22: travel day</h3>
+    <ul>
+      <li><strong>Parking:</strong> Fine Airport Parking, Hobby 2 Garage rooftop, 7901 Airport Blvd. Entry is by the emailed voucher. Chris: <span class="conf">HOU620353</span> · Martin: <span class="conf">HOU620355</span>. Be there around 8:00 p.m.</li>
+      <li><strong>Flight:</strong> Southwest WN 3798 — Hobby 10:35 p.m. CT, lands Denver 12:15 a.m. MT.</li>
+      <li><strong>On landing:</strong> Enterprise pickup at 12:30 a.m. (confirmation <span class="conf">81721622</span>). Bring driver's license and payment card — Leslie can be added as a free spouse driver at the counter.</li>
+      <li>Then the drive to Carrie's in Lakewood.</li>
+    </ul>
+  </div>
+
+  <div class="kd-phase" data-phase="2026-12-23" hidden>
+    <h3>Today — Wednesday, December 23: arrival day</h3>
+    <ul>
+      <li>We landed at 12:15 a.m. — pick up the rental, drive to Carrie's, and sleep in.</li>
+      <li><strong>Christkindlmarket: last day today</strong> — Tivoli Quad, 11:00 a.m.–9:00 p.m.</li>
+      <li>Same stop, if energy allows: the Mile High Tree (5:00–10:00 p.m.) and the drone show at 7:00 p.m.</li>
+    </ul>
+  </div>
+
+  <div class="kd-phase" data-phase="2026-12-24" hidden>
+    <h3>Today — Thursday, December 24: Christmas Eve</h3>
+    <ul>
+      <li>Home-base day at Carrie's — no fixed schedule.</li>
+      <li><strong>Tonight's pick:</strong> Trail of Lights at Chatfield Farms — entry 5:00–8:30 p.m., timed tickets.</li>
+      <li>Rink at Belmar is open noon–4:00 p.m. only today; New Terrain Brewing closes at 6:00 p.m.</li>
+      <li>Heads up: most ticketed venues are closed tomorrow.</li>
+    </ul>
+  </div>
+
+  <div class="kd-phase" data-phase="2026-12-25" hidden>
+    <h3>Today — Friday, December 25: Christmas Day</h3>
+    <ul>
+      <li>Home day at Carrie's — Merry Christmas!</li>
+      <li>Closed today: the Christkindlmarket, the lights shows, museums, and breweries.</li>
+      <li>Still running tonight: the Mile High Tree (5:00–10:00 p.m.) and the drone show at 7:00 p.m.</li>
+    </ul>
+  </div>
+
+  <div class="kd-phase" data-phase="2026-12-26" hidden>
+    <h3>Today — Saturday, December 26: open day</h3>
+    <ul>
+      <li>Nothing booked — a flexible day. Options: ice skating at the Rink at Belmar, or a stroll through Golden's Clear Creek lights.</li>
+      <li><strong>Tonight's lights:</strong> Zoo Lights (peak pricing tonight) or Trail of Lights (closer and easier).</li>
+      <li>Early night — tomorrow is the big Winter Park day.</li>
+    </ul>
+  </div>
+
+  <div class="kd-phase" data-phase="2026-12-27" hidden>
+    <h3>Today — Sunday, December 27: Winter Park day</h3>
+    <ul>
+      <li><strong>Leave Lakewood early</strong> — resort lots fill fast, and it's about a 15-minute walk from parking to check-in.</li>
+      <li><strong>9:30 a.m. — snowcat check-in</strong> at Adventure &amp; Supply Co. in the Village (confirmation <span class="conf">IV5744DDF</span>). Waivers must already be signed — nobody rides without one.</li>
+      <li><strong>10:00–11:30 a.m. — Scenic Snowcat tour</strong>, all 8 of us.</li>
+      <li>Lunch at Sunspot, then time in the Village (ice skating at the pond).</li>
+      <li><strong>Fraser tubing</strong> at Colorado Adventure Park — no reservation; tickets by the hour at the gate.</li>
+      <li><strong>5:00 p.m. — dinner at Hernando's Pizza</strong>, table for 8 (OpenTable <span class="conf">91719</span>). Only a 10-minute grace period — don't be late.</li>
+      <li>Drive back to Lakewood after dinner.</li>
+    </ul>
+  </div>
+
+  <div class="kd-phase" data-phase="2026-12-28" hidden>
+    <h3>Today — Monday, December 28: Georgetown day</h3>
+    <ul>
+      <li><strong>Georgetown Loop train at 12:15 p.m.</strong> — Carrie has the tickets. The ride takes about an hour.</li>
+      <li>Late lunch in Georgetown after the train.</li>
+      <li>Tonight: Zoo Lights drops to standard pricing, if anyone wants a lights night.</li>
+    </ul>
+  </div>
+
+  <div class="kd-phase" data-phase="2026-12-29" hidden>
+    <h3>Today — Tuesday, December 29: departure day</h3>
+    <ul>
+      <li>Pack up — daytime activities only; the flight is tonight.</li>
+      <li><strong>Return the rental at DEN by 6:30 p.m.</strong></li>
+      <li><strong>Flight:</strong> Southwest WN 1984 — Denver 8:50 p.m. MT, lands Hobby 12:15 a.m. CT.</li>
+    </ul>
+  </div>
+
+  <div class="kd-phase" data-phase="2026-12-30" hidden>
+    <h3>Today — Wednesday, December 30: home</h3>
+    <ul>
+      <li>We landed at Hobby at 12:15 a.m.</li>
+      <li>Take the Fine Parking shuttle back to the Hobby 2 rooftop to collect both cars.</li>
+      <li>Home — trip complete.</li>
+    </ul>
+  </div>
+
+  <div class="kd-phase" data-phase="after" hidden>
+    <h3>Trip complete</h3>
+    <ul>
+      <li>Trip complete — hope everyone had a great Christmas. Thanks for a wonderful week, Carrie!</li>
+    </ul>
+  </div>
+</section>
 
 <section id="plan">
   <h2>Day-by-day plan</h2>
@@ -295,6 +410,37 @@ section{scroll-margin-top:64px}
   wire("person-filter", "data-person", function(v){ person = v; });
   wire("status-filter", "data-status", function(v){ openOnly = v === "open"; });
   apply();
+})();
+</script>
+<script>
+(function(){
+  // Key details: show the phase that matches today's date. The
+  // "Before you go" phase is visible by default in the markup, so it
+  // is also the fallback if anything about the date is ambiguous.
+  var phases = document.querySelectorAll(".kd-phase");
+  if (!phases.length) return;
+  function dayKey(d){
+    var m = String(d.getMonth() + 1), day = String(d.getDate());
+    if (m.length < 2) m = "0" + m;
+    if (day.length < 2) day = "0" + day;
+    return d.getFullYear() + "-" + m + "-" + day;
+  }
+  var today = dayKey(new Date());
+  var phase = "before";
+  if (today > "2026-12-30") phase = "after";
+  else if (today >= "2026-12-22") phase = today;
+  phases.forEach(function(p){ p.hidden = p.getAttribute("data-phase") !== phase; });
+  // Fill in the live countdown line in the Before-you-go phase.
+  var cd = document.getElementById("kd-countdown");
+  if (cd) {
+    var now = new Date();
+    var start = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+    var target = new Date(2026, 11, 22);
+    var days = Math.round((target - start) / 86400000);
+    if (days > 1) cd.textContent = days + " days to go — we fly out on Tuesday evening, December 22.";
+    else if (days === 1) cd.textContent = "tomorrow we fly to Denver — Tuesday evening, December 22.";
+    else if (days === 0) cd.textContent = "today's the day — we fly out this evening, December 22.";
+  }
 })();
 </script>
 </body>
