@@ -6,81 +6,148 @@
 <title>Denver Christmas Trip 2026</title>
 <style>
 :root{
-  --ink:#16283a; --ink-soft:#3d556e; --paper:#f7fafc; --card:#ffffff;
-  --pine:#1d4d3b; --pine-dark:#123527; --sky:#dcebf5; --accent:#b3541e;
-  --line:#c9d8e2; --open-bg:#fdf0e3; --open-ink:#8a4416;
+  --ink:#1c2b26; --ink-soft:#4c5f57; --paper:#faf6ee; --card:#fffdf8;
+  --pine:#1d4d3b; --pine-deep:#0f2e21; --pine-dark:#123527;
+  --sky:#dcebf5; --sky-soft:#eef4ec; --accent:#b3541e; --amber:#c97b2d;
+  --amber-soft:#f3e3c8; --line:#ddd5bf; --open-bg:#fdeeda; --open-ink:#8a4416;
+  --serif:Georgia,"Iowan Old Style","Times New Roman",serif;
+  --shadow:0 1px 2px rgba(28,43,38,.05),0 10px 28px rgba(28,43,38,.07);
 }
 *{box-sizing:border-box}
 body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
-  background:var(--paper);color:var(--ink);line-height:1.5;font-size:17px}
-header{background:linear-gradient(160deg,var(--pine-dark),var(--pine) 55%,#2a6b50);color:#fff;
-  padding:2.2rem 1.2rem 1.8rem;text-align:center}
-header h1{margin:0 0 .3rem;font-size:2rem;line-height:1.2}
-header p{margin:.2rem 0;color:#dcefe4}
-.countdown{display:inline-block;margin-top:.9rem;background:#ffffff;color:var(--pine-dark);
-  font-weight:700;font-size:1.15rem;padding:.45rem 1.1rem;border-radius:999px}
-main{max-width:880px;margin:0 auto;padding:1.2rem 1rem 3rem}
-section{background:var(--card);border:1px solid var(--line);border-radius:12px;
-  padding:1.1rem 1.2rem;margin:1rem 0}
-h2{margin:.1rem 0 .7rem;font-size:1.35rem;color:var(--pine-dark);
-  border-bottom:2px solid var(--sky);padding-bottom:.35rem}
-h3{margin:.9rem 0 .35rem;font-size:1.05rem;color:var(--ink)}
-.day{border-left:4px solid var(--pine);padding:.15rem 0 .15rem .8rem;margin:.8rem 0}
-.day h3{margin-top:0}
+  background:linear-gradient(180deg,#fbf7ec 0%,var(--paper) 340px,#f7f1e3 100%);
+  color:var(--ink);line-height:1.55;font-size:17px}
+/* ---------- Hero ---------- */
+header{position:relative;overflow:hidden;text-align:center;color:var(--pine-deep);
+  padding:3.2rem 1.2rem 7.2rem;
+  background:linear-gradient(180deg,#9dbfd9 0%,#c3dcee 34%,#e9e4cd 62%,#f7cf9a 100%)}
+.hero-art{position:absolute;inset:0;width:100%;height:100%;z-index:0}
+header::after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;opacity:.55;
+  background-image:
+    radial-gradient(2.2px 2.2px at 24px 36px,rgba(255,255,255,.95) 50%,transparent 52%),
+    radial-gradient(1.6px 1.6px at 120px 90px,rgba(255,255,255,.8) 50%,transparent 52%),
+    radial-gradient(2.8px 2.8px at 250px 150px,rgba(255,255,255,.7) 50%,transparent 52%);
+  background-size:300px 300px;animation:snowdrift 46s linear infinite}
+@keyframes snowdrift{from{background-position:0 -300px}to{background-position:40px 300px}}
+.hero-content{position:relative;z-index:2;max-width:820px;margin:0 auto}
+header h1{margin:0 0 .55rem;font-family:var(--serif);font-weight:700;
+  font-size:2.9rem;line-height:1.12;letter-spacing:.01em;color:var(--pine-deep);
+  text-shadow:0 1px 0 rgba(255,255,255,.55),0 2px 14px rgba(255,255,255,.45)}
+.hero-chips{display:flex;flex-wrap:wrap;gap:.5rem;justify-content:center;margin:.35rem 0 .2rem}
+.chip{background:rgba(255,253,248,.88);border:1px solid rgba(18,53,39,.22);color:var(--pine-dark);
+  font-weight:600;font-size:.98rem;padding:.32rem .95rem;border-radius:999px;
+  box-shadow:0 1px 4px rgba(18,53,39,.12)}
+.hero-people{margin:.55rem 0 .2rem;color:#33503f;font-weight:600;
+  text-shadow:0 1px 0 rgba(255,255,255,.5)}
+.countdown{display:inline-block;margin-top:1rem;background:var(--pine-dark);color:#fdf6e3;
+  font-weight:700;font-size:1.12rem;padding:.5rem 1.25rem;border-radius:999px;
+  box-shadow:0 4px 14px rgba(18,53,39,.35);border:1px solid rgba(255,255,255,.35)}
+/* ---------- Layout & cards ---------- */
+main{max-width:900px;margin:0 auto;padding:1.4rem 1rem 3rem}
+section{background:linear-gradient(180deg,#fffefa,var(--card));border:1px solid var(--line);
+  border-radius:16px;padding:1.25rem 1.35rem;margin:1.15rem 0;box-shadow:var(--shadow)}
+h2{margin:.05rem 0 .8rem;font-family:var(--serif);font-size:1.55rem;font-weight:700;
+  color:var(--pine-dark);border-bottom:2px solid var(--amber-soft);padding-bottom:.45rem;
+  display:flex;align-items:center;gap:.55rem}
+h2::before{content:"";flex:0 0 auto;width:1.05em;height:1.05em;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%231d4d3b' d='M12 1.5 19 12h-3.6L20.5 19h-17L8.6 12H5Z'/%3E%3Crect fill='%23b3541e' x='11' y='19' width='2' height='3.5'/%3E%3C/svg%3E") center/contain no-repeat}
+h3{margin:.95rem 0 .35rem;font-size:1.06rem;color:var(--ink)}
+.day{border-left:4px solid var(--amber);background:linear-gradient(90deg,#fdf6e7,transparent 65%);
+  border-radius:0 10px 10px 0;padding:.3rem .4rem .3rem .85rem;margin:.85rem 0}
+.day h3{margin-top:.1rem;color:var(--pine-dark)}
 .day p{margin:.25rem 0;color:var(--ink-soft)}
 table{width:100%;border-collapse:collapse;font-size:.98rem}
-th,td{text-align:left;padding:.45rem .5rem;border-bottom:1px solid var(--line);vertical-align:top}
-th{color:var(--pine-dark)}
-.conf{font-weight:700;white-space:nowrap}
+th,td{text-align:left;padding:.5rem .55rem;border-bottom:1px solid #e7dfca;vertical-align:top}
+th{color:var(--pine-dark);background:var(--sky-soft);font-size:.92rem;
+  text-transform:uppercase;letter-spacing:.04em}
+tbody tr:nth-child(even) td{background:#faf5e9}
+tbody tr:hover td{background:#f6eeda}
+.conf{font-weight:700;white-space:nowrap;color:var(--pine-dark);
+  background:var(--amber-soft);border-radius:6px;padding:.08rem .45rem}
+td.conf{background:var(--amber-soft)}
 ul{margin:.3rem 0 .6rem;padding-left:1.25rem}
 li{margin:.3rem 0}
 .note{color:var(--ink-soft);font-size:.92rem}
 .gear{list-style:none;padding-left:0}
 .gear-item{display:flex;flex-wrap:wrap;gap:.35rem .6rem;align-items:baseline;
-  padding:.35rem .2rem;border-bottom:1px solid #e6eef3}
+  padding:.38rem .3rem;border-bottom:1px solid #eee7d2}
 .gear-item .what{flex:1 1 55%}
 .gear-item .note{flex:1 1 100%}
 .pill{background:var(--sky);color:var(--ink);border-radius:999px;
-  padding:.05rem .6rem;font-size:.85rem;font-weight:600;white-space:nowrap}
-.gear-item.open{background:var(--open-bg);border-radius:6px}
+  padding:.06rem .6rem;font-size:.85rem;font-weight:600;white-space:nowrap}
+.gear-item.open{background:var(--open-bg);border-radius:8px;
+  box-shadow:inset 3px 0 0 var(--accent)}
 .pill.open{background:var(--accent);color:#fff}
 .two-col{display:grid;grid-template-columns:1fr 1fr;gap:0 1.6rem}
-@media (max-width:640px){.two-col{grid-template-columns:1fr}
-  header h1{font-size:1.6rem} body{font-size:16px}}
 .steps{counter-reset:step;list-style:none;padding-left:0}
 .steps li{margin:.55rem 0;padding-left:.2rem}
-footer{text-align:center;color:var(--ink-soft);font-size:.9rem;padding:0 1rem 2rem}
+footer{text-align:center;color:var(--ink-soft);font-size:.9rem;padding:.4rem 1rem 2.2rem}
+footer::before{content:"";display:block;width:26px;height:26px;margin:0 auto .5rem;opacity:.75;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%231d4d3b' d='M12 1.5 19 12h-3.6L20.5 19h-17L8.6 12H5Z'/%3E%3Crect fill='%23b3541e' x='11' y='19' width='2' height='3.5'/%3E%3C/svg%3E") center/contain no-repeat}
 html{scroll-behavior:smooth}
 section{scroll-margin-top:64px}
-.site-nav{position:sticky;top:0;z-index:50;background:var(--pine-dark);
+/* ---------- Nav ---------- */
+.site-nav{position:sticky;top:0;z-index:50;background:linear-gradient(180deg,var(--pine-dark),var(--pine-deep));
   display:flex;gap:.4rem;overflow-x:auto;white-space:nowrap;
-  padding:.55rem .8rem;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+  padding:.55rem .8rem;-webkit-overflow-scrolling:touch;scrollbar-width:none;
+  box-shadow:0 2px 12px rgba(15,46,33,.35)}
 .site-nav::-webkit-scrollbar{display:none}
 .site-nav a{color:#dcefe4;text-decoration:none;font-weight:600;font-size:.95rem;
-  padding:.35rem .8rem;border-radius:999px;border:1px solid rgba(255,255,255,.25)}
+  padding:.38rem .85rem;border-radius:999px;border:1px solid rgba(255,255,255,.25)}
 .site-nav a:hover{background:rgba(255,255,255,.15);color:#fff}
-.site-nav a.active{background:#fff;color:var(--pine-dark)}
+.site-nav a.active{background:#fdf6e3;color:var(--pine-dark);border-color:#fdf6e3}
+/* ---------- Gear filters ---------- */
 .filters{display:flex;flex-wrap:wrap;gap:.4rem;margin:.6rem 0 .2rem;align-items:center}
 .filters .flabel{font-size:.9rem;font-weight:700;color:var(--pine-dark);margin-right:.15rem}
 .filter-btn{font:inherit;font-size:.9rem;font-weight:600;cursor:pointer;
-  background:var(--card);color:var(--ink);border:1.5px solid var(--line);
-  border-radius:999px;padding:.3rem .85rem}
+  background:#fffefa;color:var(--ink);border:1.5px solid var(--line);
+  border-radius:999px;padding:.34rem .9rem;min-height:40px}
 .filter-btn:hover{border-color:var(--pine)}
 .filter-btn.active{background:var(--pine);border-color:var(--pine);color:#fff}
 [hidden]{display:none !important}
-#key-details{background:#eef6fb;border-color:var(--pine)}
-#key-details h2{border-bottom-color:var(--pine)}
-.kd-phase h3{margin:.1rem 0 .45rem;font-size:1.15rem;color:var(--pine-dark)}
+/* ---------- Key details (hero card of the page) ---------- */
+#key-details{background:linear-gradient(165deg,#fffaf0 0%,#fdeeda 55%,#fbe3c2 100%);
+  border:2px solid var(--amber);box-shadow:0 2px 4px rgba(138,68,22,.08),0 14px 34px rgba(138,68,22,.14)}
+#key-details h2{border-bottom-color:rgba(185,84,30,.35);color:#6d3410}
+#key-details h2::before{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23b3541e' d='M12 1.5 19 12h-3.6L20.5 19h-17L8.6 12H5Z'/%3E%3Crect fill='%23123527' x='11' y='19' width='2' height='3.5'/%3E%3C/svg%3E")}
+.kd-phase h3{margin:.15rem 0 .5rem;font-family:var(--serif);font-size:1.32rem;color:#6d3410}
 .kd-phase ul{margin-bottom:.1rem}
-.kd-phase li{margin:.4rem 0}
+.kd-phase li{margin:.42rem 0}
+@media (max-width:640px){.two-col{grid-template-columns:1fr}
+  header{padding:2.4rem 1rem 6.2rem}
+  header h1{font-size:2.05rem}
+  body{font-size:16px}
+  section{padding:1.05rem 1rem}
+  table{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch}}
+@media (prefers-reduced-motion: reduce){
+  html{scroll-behavior:auto}
+  header::after{animation:none}
+}
 </style>
 </head>
 <body>
 <header>
-  <h1>Denver Christmas Trip 2026</h1>
-  <p>December 22–29, 2026 · Staying at Carrie's house in Lakewood, Colorado</p>
-  <p>Chris, Leslie, Gray (16), Ellis (12), Cohen (10), Lynn &amp; Marty — with Carrie hosting</p>
-  <div class="countdown" id="countdown">Counting down…</div>
+  <svg class="hero-art" viewBox="0 0 1440 400" preserveAspectRatio="xMidYMax slice" aria-hidden="true" focusable="false">
+    <circle cx="1150" cy="104" r="74" fill="#f6b352" opacity="0.25"/>
+    <circle cx="1150" cy="104" r="42" fill="#f6b352" opacity="0.9"/>
+    <path fill="#a9c2d4" d="M0,252 L170,140 L290,216 L430,105 L560,206 L700,130 L845,226 L975,120 L1105,211 L1245,110 L1365,201 L1440,150 L1440,400 L0,400 Z"/>
+    <g fill="#ffffff" opacity="0.92">
+      <path d="M430,105 L409,127 L423,123 L430,134 L438,122 L451,127 Z"/><path d="M975,120 L954,142 L968,138 L975,149 L983,137 L996,142 Z"/><path d="M1245,110 L1224,132 L1238,128 L1245,139 L1253,127 L1266,132 Z"/>
+      <path d="M170,140 L149,162 L163,158 L170,169 L178,157 L191,162 Z"/><path d="M700,130 L679,152 L693,148 L700,159 L708,147 L721,152 Z"/>
+    </g>
+    <path fill="#527a68" d="M0,296 L140,205 L275,269 L415,178 L565,273 L715,192 L875,279 L1025,185 L1175,273 L1325,198 L1440,253 L1440,400 L0,400 Z"/>
+    <g fill="#ffffff" opacity="0.8">
+      <path d="M415,178 L394,200 L408,196 L415,207 L423,195 L436,200 Z"/><path d="M1025,185 L1004,207 L1018,203 L1025,214 L1033,202 L1046,207 Z"/><path d="M140,205 L119,227 L133,223 L140,234 L148,222 L161,227 Z"/>
+    </g>
+    <path fill="#123527" d="M0,338 C200,314 420,331 700,324 C980,317 1220,337 1440,322 L1440,400 L0,400 Z"/>
+    <g fill="#0b241a"><polygon points="58,286 46,322 70,322"/><polygon points="58,304 42,342 74,342"/><rect x="56" y="348" width="4" height="9"/><polygon points="122,301 114,326 130,326"/><polygon points="122,314 111,340 133,340"/><rect x="121" y="344" width="3" height="6"/><polygon points="212,274 198,315 226,315"/><polygon points="212,294 194,338 230,338"/><rect x="210" y="345" width="5" height="10"/><polygon points="332,292 322,321 342,321"/><polygon points="332,306 319,337 345,337"/><rect x="330" y="342" width="3" height="7"/><polygon points="468,309 461,331 475,331"/><polygon points="468,320 458,343 478,343"/><rect x="467" y="347" width="2" height="6"/><polygon points="602,284 591,316 613,316"/><polygon points="602,300 588,334 616,334"/><rect x="600" y="340" width="4" height="8"/><polygon points="758,301 750,326 766,326"/><polygon points="758,314 747,340 769,340"/><rect x="757" y="344" width="3" height="6"/><polygon points="905,272 892,310 918,310"/><polygon points="905,291 888,331 922,331"/><rect x="903" y="338" width="4" height="9"/><polygon points="1062,300 1053,326 1071,326"/><polygon points="1062,313 1050,342 1074,342"/><rect x="1060" y="346" width="3" height="7"/><polygon points="1212,282 1201,316 1223,316"/><polygon points="1212,299 1197,335 1227,335"/><rect x="1210" y="340" width="4" height="9"/><polygon points="1332,305 1324,330 1340,330"/><polygon points="1332,318 1321,344 1343,344"/><rect x="1331" y="348" width="3" height="6"/><polygon points="1402,272 1389,312 1415,312"/><polygon points="1402,292 1384,334 1420,334"/><rect x="1400" y="340" width="4" height="10"/></g>
+  </svg>
+  <div class="hero-content">
+    <h1>Denver Christmas Trip 2026</h1>
+    <p class="hero-chips"><span class="chip">December 22–29, 2026</span><span class="chip">Staying at Carrie's house in Lakewood, Colorado</span></p>
+    <p class="hero-people">Chris, Leslie, Gray (16), Ellis (12), Cohen (10), Lynn &amp; Marty — with Carrie hosting</p>
+    <div class="countdown" id="countdown">Counting down…</div>
+  </div>
 </header>
 <nav class="site-nav" aria-label="Page sections">
   <a href="#key-details">Key details</a>
