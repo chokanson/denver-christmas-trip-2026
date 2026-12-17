@@ -431,9 +431,9 @@
   {
    "person": "Cohen",
    "category": "Waterproof snow pants or bibs",
-   "need": "need",
+   "need": "have",
    "status": "unchecked",
-   "note": "Starting from scratch \u2014 check Gray/Ellis hand-me-downs first. Clothing size: Youth 8/10 or 10/12 (brand-dependent); small for his age (Nov 15, 2026)"
+   "note": "Leslie got from FB Marketplace "
   },
   {
    "person": "Cohen",
@@ -510,7 +510,7 @@
    "category": "Hand warmers",
    "need": "have",
    "status": "unchecked",
-   "note": "Starting from scratch \u2014 go look for this: check Gray/Ellis hand-me-downs first before buying (Nov 15, 2026)"
+   "note": "Chris bought bulk box"
   },
   {
    "person": "Cohen",
@@ -797,5 +797,16 @@
    "day_key": "dec24"
   }
  ],
- "group_notes": []
+ "group_notes": [
+  [
+   "Red Rocks Christmas in Color",
+   "a drive through trail of lights/light show- pay per vehichle. we can park at the trading post and pile into one car for the trail if we want to all be together",
+   "yes "
+  ],
+  [
+   "Chatfield Trail of Lights",
+   "Part of Denver Botanical Gardens; I would rather not support zoo lights",
+   "yes "
+  ]
+ ]
 }
