@@ -1,0 +1,800 @@
+{
+ "updated": "December 17, 2026",
+ "gear": [
+  {
+   "person": "Chris",
+   "category": "Waterproof insulated jacket (or shell + puffy)",
+   "need": "have",
+   "status": "unchecked",
+   "note": "Spyder ski jacket from his ski days, plus an Alpha Industries N-3B parka (confirmed Nov 15, 2026); Caprock list also had an insulated puffy + wind/rain shell"
+  },
+  {
+   "person": "Chris",
+   "category": "Waterproof snow pants or bibs",
+   "need": "need",
+   "status": "borrow",
+   "note": "Borrow from Carrie \u2014 adult bibs size L (Chris wears M/L, Nov 25, 2026). Does not own snow pants (confirmed Nov 15, 2026)."
+  },
+  {
+   "person": "Chris",
+   "category": "Base layer top",
+   "need": "have",
+   "status": "unchecked",
+   "note": "Owns 2 (Caprock list)"
+  },
+  {
+   "person": "Chris",
+   "category": "Base layer bottom",
+   "need": "have",
+   "status": "unchecked",
+   "note": "Owns 1 (Caprock list)"
+  },
+  {
+   "person": "Chris",
+   "category": "Mid layer (fleece)",
+   "need": "have",
+   "status": "unchecked",
+   "note": "From Caprock list"
+  },
+  {
+   "person": "Chris",
+   "category": "Waterproof insulated gloves or mittens",
+   "need": "need",
+   "status": "fit_check",
+   "note": "Has a pair in the winter gear bin from the Santa Fe trip \u2014 fit and age unknown; verify fit and condition before relying on them (confirmed Nov 15, 2026). Backup if the bin pair fails: Carrie's men's gloves size L."
+  },
+  {
+   "person": "Chris",
+   "category": "Liner gloves",
+   "need": "need",
+   "status": "borrow",
+   "note": "Borrow from Carrie \u2014 glove liners x6 at her house."
+  },
+  {
+   "person": "Chris",
+   "category": "Warm hat",
+   "need": "have",
+   "status": "unchecked",
+   "note": "Beanie (Caprock list)"
+  },
+  {
+   "person": "Chris",
+   "category": "Neck gaiter or balaclava",
+   "need": "need",
+   "status": "borrow",
+   "note": "Borrow from Carrie \u2014 balaclavas x4 at her house."
+  },
+  {
+   "person": "Chris",
+   "category": "Wool or ski socks (not cotton)",
+   "need": "have",
+   "status": "unchecked",
+   "note": "Wool socks (Caprock list)"
+  },
+  {
+   "person": "Chris",
+   "category": "Waterproof winter boots with tread",
+   "need": "have",
+   "status": "unchecked",
+   "note": "Real snow boots from the February DC trip (confirmed Nov 15, 2026)"
+  },
+  {
+   "person": "Chris",
+   "category": "Sunglasses or goggles",
+   "need": "need",
+   "status": "borrow",
+   "note": "Borrow from Carrie if she has a spare pair; otherwise pick up a pair in Colorado after arriving (Chris's call, Dec 17, 2026). No one in the family owns goggles."
+  },
+  {
+   "person": "Chris",
+   "category": "Hand warmers",
+   "need": "have",
+   "status": "unchecked",
+   "note": "Ordered a bulk box from Amazon"
+  },
+  {
+   "person": "Chris",
+   "category": "Lip balm and sunscreen (altitude sun)",
+   "need": "have",
+   "status": "unchecked",
+   "note": "Ordered SPF15 Chapstick on Amazon; have suncreen from the Summer"
+  },
+  {
+   "person": "Chris",
+   "category": "Daypack",
+   "need": "have",
+   "status": "unchecked",
+   "note": ""
+  },
+  {
+   "person": "Leslie",
+   "category": "Waterproof insulated jacket (or shell + puffy)",
+   "need": "have",
+   "status": "unchecked",
+   "note": "Has a few heavy coats \u2014 whether any is water-resistant for snow is unknown. Tops: Adult Small; other sizes unknown (Nov 15, 2026)"
+  },
+  {
+   "person": "Leslie",
+   "category": "Waterproof snow pants or bibs",
+   "need": "have",
+   "status": "unchecked",
+   "note": "Bought on FB Marketplace "
+  },
+  {
+   "person": "Leslie",
+   "category": "Base layer top",
+   "need": "unset",
+   "status": "unchecked",
+   "note": "Tops: Adult Small; other sizes unknown (Nov 15, 2026)"
+  },
+  {
+   "person": "Leslie",
+   "category": "Base layer bottom",
+   "need": "need",
+   "status": "borrow",
+   "note": "Borrow from Carrie \u2014 women's fleece leggings S/M x3 (Leslie wears Adult Small)."
+  },
+  {
+   "person": "Leslie",
+   "category": "Mid layer (fleece)",
+   "need": "have",
+   "status": "unchecked",
+   "note": "Borrow from Carrie \u2014 women's mid layer size S (two at her house, one Columbia)."
+  },
+  {
+   "person": "Leslie",
+   "category": "Waterproof insulated gloves or mittens",
+   "need": "need",
+   "status": "borrow",
+   "note": "Borrow from Carrie \u2014 women's gloves size M."
+  },
+  {
+   "person": "Leslie",
+   "category": "Liner gloves",
+   "need": "need",
+   "status": "borrow",
+   "note": "Borrow from Carrie \u2014 glove liners x6."
+  },
+  {
+   "person": "Leslie",
+   "category": "Warm hat",
+   "need": "need",
+   "status": "borrow",
+   "note": "Borrow from Carrie \u2014 women's hat and head band."
+  },
+  {
+   "person": "Leslie",
+   "category": "Neck gaiter or balaclava",
+   "need": "need",
+   "status": "borrow",
+   "note": "Borrow from Carrie \u2014 balaclavas x4 / headbands x3."
+  },
+  {
+   "person": "Leslie",
+   "category": "Wool or ski socks (not cotton)",
+   "need": "have",
+   "status": "unchecked",
+   "note": ""
+  },
+  {
+   "person": "Leslie",
+   "category": "Waterproof winter boots with tread",
+   "need": "have",
+   "status": "unchecked",
+   "note": "Bought on FB Marketplace"
+  },
+  {
+   "person": "Leslie",
+   "category": "Sunglasses or goggles",
+   "need": "have",
+   "status": "unchecked",
+   "note": ""
+  },
+  {
+   "person": "Leslie",
+   "category": "Hand warmers",
+   "need": "unset",
+   "status": "unchecked",
+   "note": ""
+  },
+  {
+   "person": "Leslie",
+   "category": "Lip balm and sunscreen (altitude sun)",
+   "need": "unset",
+   "status": "unchecked",
+   "note": ""
+  },
+  {
+   "person": "Leslie",
+   "category": "Daypack",
+   "need": "unset",
+   "status": "unchecked",
+   "note": ""
+  },
+  {
+   "person": "Gray",
+   "category": "Waterproof insulated jacket (or shell + puffy)",
+   "need": "need",
+   "status": "borrow",
+   "note": "Borrow from Carrie \u2014 men's North Face ski jacket (shell + mid layer) size M. Gray wears Adult Small, verging on Medium."
+  },
+  {
+   "person": "Gray",
+   "category": "Waterproof snow pants or bibs",
+   "need": "need",
+   "status": "borrow",
+   "note": "Borrow from Carrie \u2014 men's ski pants size M."
+  },
+  {
+   "person": "Gray",
+   "category": "Base layer top",
+   "need": "have",
+   "status": "unchecked",
+   "note": "Bought a men\u2019s small from Academy"
+  },
+  {
+   "person": "Gray",
+   "category": "Base layer bottom",
+   "need": "have",
+   "status": "unchecked",
+   "note": "Carrie's only men's base layer pants are size L \u2014 allocated to Martin. Gray's base layer bottoms still open."
+  },
+  {
+   "person": "Gray",
+   "category": "Mid layer (fleece)",
+   "need": "need",
+   "status": "borrow",
+   "note": "Borrow from Carrie \u2014 men's Columbia fleece jacket size M."
+  },
+  {
+   "person": "Gray",
+   "category": "Waterproof insulated gloves or mittens",
+   "need": "have",
+   "status": "unchecked",
+   "note": ""
+  },
+  {
+   "person": "Gray",
+   "category": "Liner gloves",
+   "need": "need",
+   "status": "borrow",
+   "note": "Borrow from Carrie \u2014 glove liners x6."
+  },
+  {
+   "person": "Gray",
+   "category": "Warm hat",
+   "need": "need",
+   "status": "borrow",
+   "note": "Borrow from Carrie \u2014 beanies x5 (various sizes)."
+  },
+  {
+   "person": "Gray",
+   "category": "Neck gaiter or balaclava",
+   "need": "have",
+   "status": "unchecked",
+   "note": "Borrow from Carrie \u2014 balaclavas x4."
+  },
+  {
+   "person": "Gray",
+   "category": "Wool or ski socks (not cotton)",
+   "need": "unset",
+   "status": "unchecked",
+   "note": ""
+  },
+  {
+   "person": "Gray",
+   "category": "Waterproof winter boots with tread",
+   "need": "have",
+   "status": "unchecked",
+   "note": "Real snow boots from the February DC trip \u2014 check whether they still fit (Nov 15, 2026). Likely too big for Ellis."
+  },
+  {
+   "person": "Gray",
+   "category": "Sunglasses or goggles",
+   "need": "need",
+   "status": "borrow",
+   "note": "Borrow from Carrie if she has a spare pair; otherwise pick up a pair in Colorado after arriving (Chris's call, Dec 17, 2026)."
+  },
+  {
+   "person": "Gray",
+   "category": "Hand warmers",
+   "need": "unset",
+   "status": "unchecked",
+   "note": ""
+  },
+  {
+   "person": "Gray",
+   "category": "Lip balm and sunscreen (altitude sun)",
+   "need": "unset",
+   "status": "unchecked",
+   "note": ""
+  },
+  {
+   "person": "Gray",
+   "category": "Daypack",
+   "need": "unset",
+   "status": "unchecked",
+   "note": ""
+  },
+  {
+   "person": "Ellis",
+   "category": "Waterproof insulated jacket (or shell + puffy)",
+   "need": "have",
+   "status": "unchecked",
+   "note": "Insulated winter jacket + wind/rain shell (Caprock list). Carrie also has a youth 14/16 Columbia shell as a spare (Ellis wears Youth XL)."
+  },
+  {
+   "person": "Ellis",
+   "category": "Waterproof snow pants or bibs",
+   "need": "have",
+   "status": "unchecked",
+   "note": "The #1 gap \u2014 essential for skiing and snow play. Clothing size: Youth XL/L (brand-dependent). Carrie has no youth snow pants \u2014 stays a buy."
+  },
+  {
+   "person": "Ellis",
+   "category": "Base layer top",
+   "need": "have",
+   "status": "unchecked",
+   "note": "Owns 2 (Caprock list)"
+  },
+  {
+   "person": "Ellis",
+   "category": "Base layer bottom",
+   "need": "have",
+   "status": "unchecked",
+   "note": "Owns 1\u20132 (Caprock list)"
+  },
+  {
+   "person": "Ellis",
+   "category": "Mid layer (fleece)",
+   "need": "have",
+   "status": "unchecked",
+   "note": "Fleece or light puffy (Caprock list)"
+  },
+  {
+   "person": "Ellis",
+   "category": "Waterproof insulated gloves or mittens",
+   "need": "have",
+   "status": "unchecked",
+   "note": "Insulated gloves on his checklist \u2014 fit check flagged, he grows fast"
+  },
+  {
+   "person": "Ellis",
+   "category": "Liner gloves",
+   "need": "na",
+   "status": "unchecked",
+   "note": "Borrow from Carrie \u2014 glove liners x6."
+  },
+  {
+   "person": "Ellis",
+   "category": "Warm hat",
+   "need": "have",
+   "status": "unchecked",
+   "note": "Beanie (Caprock list)"
+  },
+  {
+   "person": "Ellis",
+   "category": "Neck gaiter or balaclava",
+   "need": "have",
+   "status": "unchecked",
+   "note": "From Caprock list"
+  },
+  {
+   "person": "Ellis",
+   "category": "Wool or ski socks (not cotton)",
+   "need": "have",
+   "status": "unchecked",
+   "note": "Wool socks \u00d74 (Caprock list)"
+  },
+  {
+   "person": "Ellis",
+   "category": "Waterproof winter boots with tread",
+   "need": "have",
+   "status": "unchecked",
+   "note": "Bought on FB Marketplace"
+  },
+  {
+   "person": "Ellis",
+   "category": "Sunglasses or goggles",
+   "need": "need",
+   "status": "borrow",
+   "note": "Borrow from Carrie if she has a spare pair; otherwise pick up a pair in Colorado after arriving (Chris's call, Dec 17, 2026)."
+  },
+  {
+   "person": "Ellis",
+   "category": "Hand warmers",
+   "need": "have",
+   "status": "unchecked",
+   "note": "From Caprock list"
+  },
+  {
+   "person": "Ellis",
+   "category": "Lip balm and sunscreen (altitude sun)",
+   "need": "unset",
+   "status": "unchecked",
+   "note": ""
+  },
+  {
+   "person": "Ellis",
+   "category": "Daypack",
+   "need": "unset",
+   "status": "unchecked",
+   "note": ""
+  },
+  {
+   "person": "Cohen",
+   "category": "Waterproof insulated jacket (or shell + puffy)",
+   "need": "unset",
+   "status": "unchecked",
+   "note": "Starting from scratch \u2014 check Gray/Ellis hand-me-downs first. Clothing size: Youth 8/10 or 10/12 (brand-dependent); small for his age (Nov 15, 2026)"
+  },
+  {
+   "person": "Cohen",
+   "category": "Waterproof snow pants or bibs",
+   "need": "need",
+   "status": "unchecked",
+   "note": "Starting from scratch \u2014 check Gray/Ellis hand-me-downs first. Clothing size: Youth 8/10 or 10/12 (brand-dependent); small for his age (Nov 15, 2026)"
+  },
+  {
+   "person": "Cohen",
+   "category": "Base layer top",
+   "need": "unset",
+   "status": "unchecked",
+   "note": "Starting from scratch \u2014 go look for this: check Gray/Ellis hand-me-downs first before buying (Nov 15, 2026)"
+  },
+  {
+   "person": "Cohen",
+   "category": "Base layer bottom",
+   "need": "unset",
+   "status": "unchecked",
+   "note": "Starting from scratch \u2014 go look for this: check Gray/Ellis hand-me-downs first before buying (Nov 15, 2026)"
+  },
+  {
+   "person": "Cohen",
+   "category": "Mid layer (fleece)",
+   "need": "unset",
+   "status": "unchecked",
+   "note": "Starting from scratch \u2014 go look for this: check Gray/Ellis hand-me-downs first before buying (Nov 15, 2026)"
+  },
+  {
+   "person": "Cohen",
+   "category": "Waterproof insulated gloves or mittens",
+   "need": "have",
+   "status": "unchecked",
+   "note": "Starting from scratch \u2014 go look for this: check Gray/Ellis hand-me-downs first before buying (Nov 15, 2026)"
+  },
+  {
+   "person": "Cohen",
+   "category": "Liner gloves",
+   "need": "have",
+   "status": "unchecked",
+   "note": "Starting from scratch \u2014 go look for this: check Gray/Ellis hand-me-downs first before buying (Nov 15, 2026)"
+  },
+  {
+   "person": "Cohen",
+   "category": "Warm hat",
+   "need": "have",
+   "status": "unchecked",
+   "note": "Starting from scratch \u2014 go look for this: check Gray/Ellis hand-me-downs first before buying (Nov 15, 2026)"
+  },
+  {
+   "person": "Cohen",
+   "category": "Neck gaiter or balaclava",
+   "need": "unset",
+   "status": "unchecked",
+   "note": "Starting from scratch \u2014 go look for this: check Gray/Ellis hand-me-downs first before buying (Nov 15, 2026)"
+  },
+  {
+   "person": "Cohen",
+   "category": "Wool or ski socks (not cotton)",
+   "need": "unset",
+   "status": "unchecked",
+   "note": "Starting from scratch \u2014 go look for this: check Gray/Ellis hand-me-downs first before buying (Nov 15, 2026)"
+  },
+  {
+   "person": "Cohen",
+   "category": "Waterproof winter boots with tread",
+   "need": "have",
+   "status": "unchecked",
+   "note": "Bought on FB Marketplace"
+  },
+  {
+   "person": "Cohen",
+   "category": "Sunglasses or goggles",
+   "need": "need",
+   "status": "borrow",
+   "note": "Borrow from Carrie if she has a spare pair; otherwise pick up a pair in Colorado after arriving (Chris's call, Dec 17, 2026)."
+  },
+  {
+   "person": "Cohen",
+   "category": "Hand warmers",
+   "need": "have",
+   "status": "unchecked",
+   "note": "Starting from scratch \u2014 go look for this: check Gray/Ellis hand-me-downs first before buying (Nov 15, 2026)"
+  },
+  {
+   "person": "Cohen",
+   "category": "Lip balm and sunscreen (altitude sun)",
+   "need": "unset",
+   "status": "unchecked",
+   "note": "Starting from scratch \u2014 go look for this: check Gray/Ellis hand-me-downs first before buying (Nov 15, 2026)"
+  },
+  {
+   "person": "Cohen",
+   "category": "Daypack",
+   "need": "unset",
+   "status": "unchecked",
+   "note": "Starting from scratch \u2014 go look for this: check Gray/Ellis hand-me-downs first before buying (Nov 15, 2026)"
+  },
+  {
+   "person": "Lynn",
+   "category": "Waterproof insulated jacket (or shell + puffy)",
+   "need": "unset",
+   "status": "unchecked",
+   "note": "Assume they have nothing \u2014 planning assumption (Nov 15, 2026): Lynn and Marty own no usable winter gear, so every item is find, borrow, or buy. Anything they turn up in their closets is a bonus that comes off the list. Not skiing \u2014 warm spectator gear is what matters (coat, boots, gloves, hat, base layers)."
+  },
+  {
+   "person": "Lynn",
+   "category": "Waterproof snow pants or bibs",
+   "need": "have",
+   "status": "unchecked",
+   "note": "Covered \u2014 her own bright blue women's bibs size XL are already at Carrie's house (she left them there)."
+  },
+  {
+   "person": "Lynn",
+   "category": "Base layer top",
+   "need": "unset",
+   "status": "unchecked",
+   "note": "Assume they have nothing \u2014 planning assumption (Nov 15, 2026): Lynn and Marty own no usable winter gear, so every item is find, borrow, or buy. Anything they turn up in their closets is a bonus that comes off the list. Not skiing \u2014 warm spectator gear is what matters (coat, boots, gloves, hat, base layers)."
+  },
+  {
+   "person": "Lynn",
+   "category": "Base layer bottom",
+   "need": "unset",
+   "status": "unchecked",
+   "note": "Assume they have nothing \u2014 planning assumption (Nov 15, 2026): Lynn and Marty own no usable winter gear, so every item is find, borrow, or buy. Anything they turn up in their closets is a bonus that comes off the list. Not skiing \u2014 warm spectator gear is what matters (coat, boots, gloves, hat, base layers)."
+  },
+  {
+   "person": "Lynn",
+   "category": "Mid layer (fleece)",
+   "need": "need",
+   "status": "borrow",
+   "note": "Borrow from Carrie \u2014 women's fleece size M (Patagonia). Mom's size unconfirmed (Nov 25, 2026) \u2014 confirm the M fits her."
+  },
+  {
+   "person": "Lynn",
+   "category": "Waterproof insulated gloves or mittens",
+   "need": "need",
+   "status": "borrow",
+   "note": "Borrow from Carrie \u2014 women's gloves size M (size unconfirmed)."
+  },
+  {
+   "person": "Lynn",
+   "category": "Liner gloves",
+   "need": "need",
+   "status": "borrow",
+   "note": "Borrow from Carrie \u2014 glove liners x6."
+  },
+  {
+   "person": "Lynn",
+   "category": "Warm hat",
+   "need": "need",
+   "status": "borrow",
+   "note": "Borrow from Carrie \u2014 women's hat."
+  },
+  {
+   "person": "Lynn",
+   "category": "Neck gaiter or balaclava",
+   "need": "need",
+   "status": "borrow",
+   "note": "Borrow from Carrie \u2014 headbands x3 / balaclavas x4."
+  },
+  {
+   "person": "Lynn",
+   "category": "Wool or ski socks (not cotton)",
+   "need": "unset",
+   "status": "unchecked",
+   "note": "Assume they have nothing \u2014 planning assumption (Nov 15, 2026): Lynn and Marty own no usable winter gear, so every item is find, borrow, or buy. Anything they turn up in their closets is a bonus that comes off the list. Not skiing \u2014 warm spectator gear is what matters (coat, boots, gloves, hat, base layers)."
+  },
+  {
+   "person": "Lynn",
+   "category": "Waterproof winter boots with tread",
+   "need": "unset",
+   "status": "unchecked",
+   "note": "Assume they have nothing \u2014 planning assumption (Nov 15, 2026): Lynn and Marty own no usable winter gear, so every item is find, borrow, or buy. Anything they turn up in their closets is a bonus that comes off the list. Not skiing \u2014 warm spectator gear is what matters (coat, boots, gloves, hat, base layers)."
+  },
+  {
+   "person": "Lynn",
+   "category": "Sunglasses or goggles",
+   "need": "na",
+   "status": "unchecked",
+   "note": "Not needed \u2014 not skiing, spectator only. Lynn and Martin skied heavily in the '70s, '80s, and '90s but are not skiing on this trip (early-mid 70s); sunglasses are fine. Planning assumption: they have no usable ski gear."
+  },
+  {
+   "person": "Lynn",
+   "category": "Hand warmers",
+   "need": "unset",
+   "status": "unchecked",
+   "note": "Assume they have nothing \u2014 planning assumption (Nov 15, 2026): Lynn and Marty own no usable winter gear, so every item is find, borrow, or buy. Anything they turn up in their closets is a bonus that comes off the list. Not skiing \u2014 warm spectator gear is what matters (coat, boots, gloves, hat, base layers)."
+  },
+  {
+   "person": "Lynn",
+   "category": "Lip balm and sunscreen (altitude sun)",
+   "need": "unset",
+   "status": "unchecked",
+   "note": "Assume they have nothing \u2014 planning assumption (Nov 15, 2026): Lynn and Marty own no usable winter gear, so every item is find, borrow, or buy. Anything they turn up in their closets is a bonus that comes off the list. Not skiing \u2014 warm spectator gear is what matters (coat, boots, gloves, hat, base layers)."
+  },
+  {
+   "person": "Lynn",
+   "category": "Daypack",
+   "need": "unset",
+   "status": "unchecked",
+   "note": "Assume they have nothing \u2014 planning assumption (Nov 15, 2026): Lynn and Marty own no usable winter gear, so every item is find, borrow, or buy. Anything they turn up in their closets is a bonus that comes off the list. Not skiing \u2014 warm spectator gear is what matters (coat, boots, gloves, hat, base layers)."
+  },
+  {
+   "person": "Martin",
+   "category": "Waterproof insulated jacket (or shell + puffy)",
+   "need": "need",
+   "status": "borrow",
+   "note": "Borrow from Carrie \u2014 men's Dakine ski jacket size L (Martin wears M/L)."
+  },
+  {
+   "person": "Martin",
+   "category": "Waterproof snow pants or bibs",
+   "need": "need",
+   "status": "borrow",
+   "note": "Borrow from Carrie \u2014 men's windbreaker pants size M over base layers; fine for spectating and lodge time. (Her bibs L went to Chris, ski pants M to Gray.)"
+  },
+  {
+   "person": "Martin",
+   "category": "Base layer top",
+   "need": "need",
+   "status": "borrow",
+   "note": "Borrow from Carrie \u2014 men's base layer top size M (she has x2; the other is Gray's)."
+  },
+  {
+   "person": "Martin",
+   "category": "Base layer bottom",
+   "need": "need",
+   "status": "borrow",
+   "note": "Borrow from Carrie \u2014 men's base layer pants size L."
+  },
+  {
+   "person": "Martin",
+   "category": "Mid layer (fleece)",
+   "need": "need",
+   "status": "borrow",
+   "note": "Borrow from Carrie \u2014 men's wool hoodie size L."
+  },
+  {
+   "person": "Martin",
+   "category": "Waterproof insulated gloves or mittens",
+   "need": "need",
+   "status": "borrow",
+   "note": "Borrow from Carrie \u2014 men's gloves size L."
+  },
+  {
+   "person": "Martin",
+   "category": "Liner gloves",
+   "need": "need",
+   "status": "borrow",
+   "note": "Borrow from Carrie \u2014 glove liners x6."
+  },
+  {
+   "person": "Martin",
+   "category": "Warm hat",
+   "need": "need",
+   "status": "borrow",
+   "note": "Borrow from Carrie \u2014 men's hat with ear covers."
+  },
+  {
+   "person": "Martin",
+   "category": "Neck gaiter or balaclava",
+   "need": "need",
+   "status": "borrow",
+   "note": "Borrow from Carrie \u2014 balaclavas x4."
+  },
+  {
+   "person": "Martin",
+   "category": "Wool or ski socks (not cotton)",
+   "need": "unset",
+   "status": "unchecked",
+   "note": "Assume they have nothing \u2014 planning assumption (Nov 15, 2026): Lynn and Marty own no usable winter gear, so every item is find, borrow, or buy. Anything they turn up in their closets is a bonus that comes off the list. Not skiing \u2014 warm spectator gear is what matters (coat, boots, gloves, hat, base layers)."
+  },
+  {
+   "person": "Martin",
+   "category": "Waterproof winter boots with tread",
+   "need": "unset",
+   "status": "unchecked",
+   "note": "Assume they have nothing \u2014 planning assumption (Nov 15, 2026): Lynn and Marty own no usable winter gear, so every item is find, borrow, or buy. Anything they turn up in their closets is a bonus that comes off the list. Not skiing \u2014 warm spectator gear is what matters (coat, boots, gloves, hat, base layers)."
+  },
+  {
+   "person": "Martin",
+   "category": "Sunglasses or goggles",
+   "need": "na",
+   "status": "unchecked",
+   "note": "Not needed \u2014 not skiing, spectator only. Lynn and Martin skied heavily in the '70s, '80s, and '90s but are not skiing on this trip (early-mid 70s); sunglasses are fine. Planning assumption: they have no usable ski gear."
+  },
+  {
+   "person": "Martin",
+   "category": "Hand warmers",
+   "need": "unset",
+   "status": "unchecked",
+   "note": "Assume they have nothing \u2014 planning assumption (Nov 15, 2026): Lynn and Marty own no usable winter gear, so every item is find, borrow, or buy. Anything they turn up in their closets is a bonus that comes off the list. Not skiing \u2014 warm spectator gear is what matters (coat, boots, gloves, hat, base layers)."
+  },
+  {
+   "person": "Martin",
+   "category": "Lip balm and sunscreen (altitude sun)",
+   "need": "unset",
+   "status": "unchecked",
+   "note": "Assume they have nothing \u2014 planning assumption (Nov 15, 2026): Lynn and Marty own no usable winter gear, so every item is find, borrow, or buy. Anything they turn up in their closets is a bonus that comes off the list. Not skiing \u2014 warm spectator gear is what matters (coat, boots, gloves, hat, base layers)."
+  },
+  {
+   "person": "Martin",
+   "category": "Daypack",
+   "need": "unset",
+   "status": "unchecked",
+   "note": "Assume they have nothing \u2014 planning assumption (Nov 15, 2026): Lynn and Marty own no usable winter gear, so every item is find, borrow, or buy. Anything they turn up in their closets is a bonus that comes off the list. Not skiing \u2014 warm spectator gear is what matters (coat, boots, gloves, hat, base layers)."
+  }
+ ],
+ "open_todos": [
+  {
+   "title": "Decide on Trail of Lights (Chatfield) or Zoo Lights tickets",
+   "notes": "Advance timed tickets. Almost everything ticketed is closed Dec 25 \u2014 Christmas Day is a home day."
+  },
+  {
+   "title": "Plan the Christkindlmarket for arrival day, Wed Dec 23",
+   "notes": "It ENDS Dec 23 \u2014 arrival day is the only chance. Pairs with the free Mile High Tree and the 7 PM drone show at Tivoli Quad."
+  },
+  {
+   "title": "Try on the ski gloves from the Santa Fe gear bin",
+   "notes": "Check fit, age, and whether the waterproofing still holds."
+  },
+  {
+   "title": "Check whether Chris has proper ski socks",
+   "notes": "Merino, over-the-calf \u2014 different from hiking socks. Needed for rental boots."
+  },
+  {
+   "title": "Leslie: check whether any of her heavy coats is water-resistant",
+   "notes": ""
+  },
+  {
+   "title": "Get Lynn & Marty's completed gear checklists back \u2014 sizes and missing items",
+   "notes": "Email with PDFs sent Nov 15. Assumption is they have nothing \u2014 anything found is a bonus."
+  },
+  {
+   "title": "Plan the DEN arrival run: Durango seats 7 but holds only 2-3 big bags",
+   "notes": "Carrie meets us at DEN with the Outback, or plan a second luggage run to Lakewood."
+  },
+  {
+   "title": "Pack a dollar bill to decorate at Hernando's",
+   "notes": "House tradition \u2014 decorated dollar bills cover the walls."
+  },
+  {
+   "title": "Enterprise pickup Dec 23, 12:30 AM: bring driver's license + payment card",
+   "notes": "Confirmation 81721622. Premium Crossover AWD (Durango or similar). $1,046.17 due at the counter; free cancellation anytime."
+  },
+  {
+   "title": "Put Harry Potter books on Kindle",
+   "notes": ""
+  },
+  {
+   "title": "Get snowcat waivers signed for all 8 before Dec 27",
+   "notes": "Winter Park requires a signed waiver from every participant before arriving: each adult signs for themselves, a parent/guardian signs for Gray, Ellis, and Cohen. The Sign waiver link is in the Dec 17 confirmation email (ref IV5744DDF) \u2014 forward it to Leslie, Carrie, Lynn, and Marty so everyone can sign."
+  },
+  {
+   "title": "Goggles x4: borrow from Carrie or buy in Colorado",
+   "notes": "Chris decided Dec 17, 2026: no advance purchase. Ask Carrie whether she has spare goggles for Chris, Gray, Ellis, and Cohen; whatever she can't cover, pick up in Colorado after arriving (before the Dec 27 snowcat)."
+  }
+ ],
+ "picks": [
+  {
+   "choice": "Christkindlmarket + Mile High Tree + drone show",
+   "day_key": "dec23"
+  },
+  {
+   "choice": "Golden: Clear Creek lights stroll + New Terrain Brewing",
+   "day_key": "dec24"
+  }
+ ]
+}
