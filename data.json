@@ -20,7 +20,7 @@
    "category": "Base layer top",
    "need": "have",
    "status": "unchecked",
-   "note": "Owns 2 (Caprock list)"
+   "note": "Second thermal underwear top bought at Academy Dec 20, 2026 (Chris had only one)"
   },
   {
    "person": "Chris",
@@ -60,9 +60,9 @@
   {
    "person": "Chris",
    "category": "Neck gaiter or balaclava",
-   "need": "need",
-   "status": "borrow",
-   "note": "Borrow from Carrie \u2014 balaclavas x4 at her house."
+   "need": "have",
+   "status": "unchecked",
+   "note": "Neck gaiter bought at Academy Dec 20, 2026 \u2014 no longer borrowing Carrie's balaclava"
   },
   {
    "person": "Chris",
@@ -242,9 +242,9 @@
   {
    "person": "Gray",
    "category": "Mid layer (fleece)",
-   "need": "need",
-   "status": "borrow",
-   "note": "Borrow from Carrie \u2014 men's Columbia fleece jacket size M."
+   "need": "have",
+   "status": "unchecked",
+   "note": "Mid-layer fleece bought at Academy Dec 20, 2026 \u2014 no longer borrowing Carrie's Columbia fleece"
   },
   {
    "person": "Gray",
@@ -377,7 +377,7 @@
    "category": "Neck gaiter or balaclava",
    "need": "have",
    "status": "unchecked",
-   "note": "From Caprock list"
+   "note": "New neck gaiter bought at Academy Dec 20, 2026"
   },
   {
    "person": "Ellis",
@@ -424,9 +424,9 @@
   {
    "person": "Cohen",
    "category": "Waterproof insulated jacket (or shell + puffy)",
-   "need": "unset",
+   "need": "have",
    "status": "unchecked",
-   "note": "Starting from scratch \u2014 check Gray/Ellis hand-me-downs first. Clothing size: Youth 8/10 or 10/12 (brand-dependent); small for his age (Nov 15, 2026)"
+   "note": "Ski jacket bought at Academy Dec 20, 2026"
   },
   {
    "person": "Cohen",
