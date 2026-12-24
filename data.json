@@ -144,9 +144,9 @@
   {
    "person": "Leslie",
    "category": "Waterproof insulated gloves or mittens",
-   "need": "need",
-   "status": "borrow",
-   "note": "Borrow from Carrie \u2014 women's gloves size M."
+   "need": "have",
+   "status": "unchecked",
+   "note": "Leslie has her own gloves (Chris confirmed Dec 19, 2026) \u2014 Carrie's one women's M pair goes to Lynn instead."
   },
   {
    "person": "Leslie",
@@ -743,10 +743,6 @@
    "notes": "Advance timed tickets. Almost everything ticketed is closed Dec 25 \u2014 Christmas Day is a home day."
   },
   {
-   "title": "Plan the Christkindlmarket for arrival day, Wed Dec 23",
-   "notes": "It ENDS Dec 23 \u2014 arrival day is the only chance. Pairs with the free Mile High Tree and the 7 PM drone show at Tivoli Quad."
-  },
-  {
    "title": "Try on the ski gloves from the Santa Fe gear bin",
    "notes": "Check fit, age, and whether the waterproofing still holds."
   },
@@ -763,10 +759,6 @@
    "notes": "Email with PDFs sent Nov 15. Assumption is they have nothing \u2014 anything found is a bonus."
   },
   {
-   "title": "Plan the DEN arrival run: Durango seats 7 but holds only 2-3 big bags",
-   "notes": "Carrie meets us at DEN with the Outback, or plan a second luggage run to Lakewood."
-  },
-  {
    "title": "Pack a dollar bill to decorate at Hernando's",
    "notes": "House tradition \u2014 decorated dollar bills cover the walls."
   },
@@ -777,14 +769,6 @@
   {
    "title": "Get snowcat waivers signed for all 8 before Dec 27",
    "notes": "Winter Park requires a signed waiver from every participant before arriving: each adult signs for themselves, a parent/guardian signs for Gray, Ellis, and Cohen. The Sign waiver link is in the Dec 17 confirmation email (ref IV5744DDF) \u2014 forward it to Leslie, Carrie, Lynn, and Marty so everyone can sign."
-  },
-  {
-   "title": "Goggles x4: borrow from Carrie or buy in Colorado",
-   "notes": "Chris decided Dec 17, 2026: no advance purchase. Ask Carrie whether she has spare goggles for Chris, Gray, Ellis, and Cohen; whatever she can't cover, pick up in Colorado after arriving (before the Dec 27 snowcat)."
-  },
-  {
-   "title": "Add favorite snacks (ours + the kids') to Carrie's grocery list in her Notion planner",
-   "notes": ""
   }
  ],
  "picks": [
@@ -797,8 +781,12 @@
    "day_key": "dec24"
   },
   {
-   "choice": "Snowcat day: Sunday, December 27 \u2014 10 a.m. tour recommended ($104/person)",
+   "choice": "Snowcat day: Sunday, December 27 \u2014 BOOKED: 10 a.m. Scenic Snowcat tour, 8 guests (confirmation IV5744DDF); Sunspot lunch, Fraser tubing, then Hernando's at 5 p.m.",
    "day_key": "flex"
+  },
+  {
+   "choice": "Georgetown Loop New Years Train \u2014 BOOKED Mon Dec 28, 12:15 p.m. (booking 392350503), parlor tables S6 and S7; paper tickets at Will-Call by 11:45 a.m. Lunch settled: Idaho Springs (Westbound & Down / Buffalo Bar).",
+   "day_key": "dec28"
   }
  ],
  "group_notes": [
